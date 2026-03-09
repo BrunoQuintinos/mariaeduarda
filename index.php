@@ -143,27 +143,14 @@
   <div class="container">
     <div class="section-head reveal">
       <span class="section-tag">Portfólio</span>
-      <h2>Projetos criativos que unem estética, estratégia e presença digital</h2>
+      <h2>Projetos organizados por categoria</h2>
       <p>
-        Uma seleção de trabalhos pensados para diferentes objetivos e formatos.
-        Aqui, cada peça representa um olhar atento para comunicação visual, narrativa e posicionamento.
+        Selecione uma categoria e explore os trabalhos com visual mais limpo,
+        foco total nas imagens e visualização ampliada ao clicar.
       </p>
     </div>
 
-    <div class="portfolio-top reveal">
-      <div class="portfolio-intro glass">
-        <div class="portfolio-intro-icon">
-          <i class="fa-solid fa-layer-group"></i>
-        </div>
-        <div>
-          <strong>Portfólio por categoria</strong>
-          <p>
-            Navegue entre criativos, logos, vídeos e projetos de storymaker.
-            A estrutura já está pronta para, no futuro, ser alimentada por painel em PHP.
-          </p>
-        </div>
-      </div>
-
+    <div class="portfolio-toolbar reveal">
       <div class="portfolio-filters glass">
         <button class="filter-btn active" data-filter="all">Todos</button>
         <button class="filter-btn" data-filter="criativos">Criativos</button>
@@ -173,156 +160,67 @@
       </div>
     </div>
 
-    <div class="portfolio-grid">
-      <!-- destaque grande -->
-      <article class="portfolio-card featured glass reveal" data-category="videos">
-        <div class="portfolio-media">
-          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1400&q=80" alt="Projeto em vídeo para redes sociais">
-          <div class="portfolio-overlay"></div>
-        </div>
+    <div class="portfolio-grid portfolio-gallery">
+      <a href="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1600&q=80" class="portfolio-card featured glass reveal" data-category="criativos">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80" alt="Projeto criativo 1">
+        <span class="portfolio-hover"><i class="fa-solid fa-expand"></i></span>
+      </a>
 
-        <div class="portfolio-content">
-          <span class="portfolio-badge">Vídeos</span>
-          <h3>Campanha audiovisual para posicionamento digital</h3>
-          <p>
-            Projeto com foco em vídeos curtos para redes sociais, combinando captação,
-            edição dinâmica e narrativa visual para aumentar percepção de valor da marca.
-          </p>
-          <a href="#" class="portfolio-link">
-            Ver projeto
-            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-          </a>
-        </div>
-      </article>
+      <a href="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1600&q=80" class="portfolio-card tall glass reveal" data-category="videos">
+        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1200&q=80" alt="Projeto vídeo 1">
+        <span class="portfolio-hover"><i class="fa-solid fa-expand"></i></span>
+      </a>
 
-      <article class="portfolio-card tall glass reveal" data-category="criativos">
-        <div class="portfolio-media">
-          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80" alt="Criativo para social media">
-          <div class="portfolio-overlay"></div>
-        </div>
-        <div class="portfolio-content">
-          <span class="portfolio-badge">Criativos</span>
-          <h3>Peças visuais para campanhas e social media</h3>
-          <p>
-            Artes criadas para gerar impacto visual, leitura rápida e presença profissional nas redes.
-          </p>
-          <a href="#" class="portfolio-link">
-            Ver projeto
-            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-          </a>
-        </div>
-      </article>
+      <a href="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1600&q=80" class="portfolio-card glass reveal" data-category="logos">
+        <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1200&q=80" alt="Projeto logo 1">
+        <span class="portfolio-hover"><i class="fa-solid fa-expand"></i></span>
+      </a>
 
-      <article class="portfolio-card glass reveal" data-category="logos">
-        <div class="portfolio-media">
-          <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1200&q=80" alt="Criação de logo simples">
-          <div class="portfolio-overlay"></div>
-        </div>
-        <div class="portfolio-content">
-          <span class="portfolio-badge">Logos</span>
-          <h3>Identidade visual simples e funcional</h3>
-          <p>
-            Desenvolvimento de logos com visual limpo, objetivo e alinhado à proposta de cada cliente.
-          </p>
-          <a href="#" class="portfolio-link">
-            Ver projeto
-            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-          </a>
-        </div>
-      </article>
+      <a href="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1600&q=80" class="portfolio-card glass reveal" data-category="storymaker">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&q=80" alt="Projeto storymaker 1">
+        <span class="portfolio-hover"><i class="fa-solid fa-expand"></i></span>
+      </a>
 
-      <article class="portfolio-card glass reveal" data-category="storymaker">
-        <div class="portfolio-media">
-          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&q=80" alt="Projeto storymaker">
-          <div class="portfolio-overlay"></div>
-        </div>
-        <div class="portfolio-content">
-          <span class="portfolio-badge">Storymaker</span>
-          <h3>Sequência estratégica de stories</h3>
-          <p>
-            Estruturação de stories com intenção, ritmo e clareza para aproximar marca e público.
-          </p>
-          <a href="#" class="portfolio-link">
-            Ver projeto
-            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-          </a>
-        </div>
-      </article>
+      <a href="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=1600&q=80" class="portfolio-card wide glass reveal" data-category="videos">
+        <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=1200&q=80" alt="Projeto vídeo 2">
+        <span class="portfolio-hover"><i class="fa-solid fa-expand"></i></span>
+      </a>
 
-      <article class="portfolio-card wide glass reveal" data-category="videos">
-        <div class="portfolio-media">
-          <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=1400&q=80" alt="Edição de vídeo comercial">
-          <div class="portfolio-overlay"></div>
-        </div>
-        <div class="portfolio-content">
-          <span class="portfolio-badge">Vídeos</span>
-          <h3>Edição comercial com ritmo e estética moderna</h3>
-          <p>
-            Vídeo pensado para destacar produto, serviço e percepção de profissionalismo no digital.
-          </p>
-          <a href="#" class="portfolio-link">
-            Ver projeto
-            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-          </a>
-        </div>
-      </article>
+      <a href="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1600&q=80" class="portfolio-card glass reveal" data-category="criativos">
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80" alt="Projeto criativo 2">
+        <span class="portfolio-hover"><i class="fa-solid fa-expand"></i></span>
+      </a>
 
-      <article class="portfolio-card glass reveal" data-category="criativos">
-        <div class="portfolio-media">
-          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80" alt="Criativos para Instagram">
-          <div class="portfolio-overlay"></div>
-        </div>
-        <div class="portfolio-content">
-          <span class="portfolio-badge">Criativos</span>
-          <h3>Conteúdo visual para Instagram</h3>
-          <p>
-            Artes e composições visuais criadas para melhorar posicionamento e consistência da marca.
-          </p>
-          <a href="#" class="portfolio-link">
-            Ver projeto
-            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-          </a>
-        </div>
-      </article>
+      <a href="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1600&q=80" class="portfolio-card glass reveal" data-category="logos">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80" alt="Projeto logo 2">
+        <span class="portfolio-hover"><i class="fa-solid fa-expand"></i></span>
+      </a>
 
-      <article class="portfolio-card glass reveal" data-category="logos">
-        <div class="portfolio-media">
-          <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80" alt="Projeto de logotipo minimalista">
-          <div class="portfolio-overlay"></div>
-        </div>
-        <div class="portfolio-content">
-          <span class="portfolio-badge">Logos</span>
-          <h3>Logo minimalista para marca pessoal</h3>
-          <p>
-            Solução simples, elegante e pensada para boa aplicação em redes e materiais digitais.
-          </p>
-          <a href="#" class="portfolio-link">
-            Ver projeto
-            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-          </a>
-        </div>
-      </article>
-
-      <article class="portfolio-card glass reveal" data-category="storymaker">
-        <div class="portfolio-media">
-          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=80" alt="Projeto de conteúdo storymaker">
-          <div class="portfolio-overlay"></div>
-        </div>
-        <div class="portfolio-content">
-          <span class="portfolio-badge">Storymaker</span>
-          <h3>Narrativa em stories com foco em conexão</h3>
-          <p>
-            Planejamento e organização de stories para comunicar valor de forma mais natural e envolvente.
-          </p>
-          <a href="#" class="portfolio-link">
-            Ver projeto
-            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-          </a>
-        </div>
-      </article>
+      <a href="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1600&q=80" class="portfolio-card glass reveal" data-category="storymaker">
+        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=80" alt="Projeto storymaker 2">
+        <span class="portfolio-hover"><i class="fa-solid fa-expand"></i></span>
+      </a>
     </div>
   </div>
 </section>
+
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Fechar">
+    <i class="fa-solid fa-xmark"></i>
+  </button>
+
+  <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Anterior">
+    <i class="fa-solid fa-chevron-left"></i>
+  </button>
+
+  <div class="lightbox-content">
+    <img src="" alt="Preview do projeto" id="lightboxImage">
+  </div>
+
+  <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Próximo">
+    <i class="fa-solid fa-chevron-right"></i>
+  </button>
+</div>
 
 
 
